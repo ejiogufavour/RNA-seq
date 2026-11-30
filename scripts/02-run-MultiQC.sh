@@ -11,9 +11,7 @@
 #SBATCH --output=.logs/outputs/%x_%j.out
 
 
-
 WORKDIR=/data/users/fejiogu/RNA-seq
-CONTAINTER=$WORKDIR/containers/fastqc-0.12.1.sif
 DATADIR=$WORKDIR/raw_data
 OUTDIR=$WORKDIR/results/summary
 
